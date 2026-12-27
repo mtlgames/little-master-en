@@ -10,7 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release: `python -X utf8 lm.py release --version 1.0-rcN` -> dist/LittleMaster_EN_v1.0-rcN.zip (bps + README). Never publish without the user.
 - Text:    `lm.py show BLOCK LO HI`, `lm.py apply BLOCK file.tsv` (id<TAB>EN), `lm.py roundtrip`, `lm.py coverage`
 - RE:      `lm.py dis ADDR`, `findptr`, `findbytes`, `freespace`, `vramfind`, `gfx`, `gfxexport`
-- Clean:   `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:   `python -X utf8 $SKILL/scripts/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Scratchpad scripts can `import lmtools`: PYTHONPATH is set in .claude/settings.json.
 
 ## Paths
